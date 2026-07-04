@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "968657780490",
+    "project_id": "ephemeral-6d280",
+    "storage_bucket": "ephemeral-6d280.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968657780490:android:a6773e1ad75f89f2ef04f3",
+        "android_client_info": {
+          "package_name": "com.xtremelc.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "968657780490-2d1kbuo77l9pmvft2vijhl0nbohcn5kp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.xtremelc.app",
+            "certificate_hash": "2d1ccd76a1367de8571fd2aef4d7eec7aa3d9f01"
+          }
+        },
+        {
+          "client_id": "968657780490-63l6ohbcro0bg6vn0u62n8av350t5s7m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.xtremelc.app",
+            "certificate_hash": "a07bf3a4af296a25b0df8ce080eebaf33d134298"
+          }
+        },
+        {
+          "client_id": "968657780490-etv3cc38dn2sjp042s474pipop3umqsr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwwJKUtyh-TY7RZFtaQyRaBpB-3guQLpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "968657780490-etv3cc38dn2sjp042s474pipop3umqsr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "968657780490-n743mqg7sn7cuvorbr3thmoe69l9ur2i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.extremeApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

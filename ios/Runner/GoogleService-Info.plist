@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>968657780490-n743mqg7sn7cuvorbr3thmoe69l9ur2i.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.968657780490-n743mqg7sn7cuvorbr3thmoe69l9ur2i</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>968657780490-2d1kbuo77l9pmvft2vijhl0nbohcn5kp.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAZeLRcJU7lOOthxZnl_zp9Qx2OGh77SZQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>968657780490</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.extremeApp</string>
+	<key>PROJECT_ID</key>
+	<string>ephemeral-6d280</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ephemeral-6d280.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:968657780490:ios:bdda30f96d339051ef04f3</string>
+</dict>
+</plist>
